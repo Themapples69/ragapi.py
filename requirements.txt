@@ -1,0 +1,5 @@
+fastapi>=0.110,<1
+uvicorn[standard]>=0.29,<1
+weaviate-client>=3.26,<4
+openai>=1.30.0
+
